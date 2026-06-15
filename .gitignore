@@ -1,0 +1,18 @@
+# Folder temporary Unity yang tidak perlu masuk GitHub
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+
+# File konfigurasi lokal milik user
+/[Uu]ser[Ss]ettings/
+*.private
+*.private.meta
+
+# File sampah sistem operasi
+.DS_Store
+Thumbs.db
+
+*.tgz
