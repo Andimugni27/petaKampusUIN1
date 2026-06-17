@@ -11,10 +11,10 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: -2067402452, guid: 8a9a760f95896c34689febc965510927, type: 3}
   m_Name: VuforiaConfiguration
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.VuforiaConfiguration
+  m_EditorClassIdentifier: 
   vuforia:
     vuforiaLicenseKey: AQUA2gH/////AAABmaS3Beleuk5+o9Vdm2GFK/hdA/n9Wr1zMeXEjZT+BUPuQgupK5DXAGnPy0dE1JLSLAjrt38l7fcLUPQxb7Nk/T9rV42Eo4N3G4rFem7rhe2kCaluWp6L3QbdvbdWfGIEXTQqVE3EEtEUh2LGBn2DslbQ9c7xlpRzALVGp3/kdJ9JGJcWbKgroCA320ugrOmqOtmzju4vZkqqeGmhhaQw1P90s9Wi+2qgYeZuqz8RNqlDFmzo2zXS3N73NOEOkabimFlfO/BnoaX3qy4+zE3XKwsBi4KrkU9VroYPj6Vk0bsuHy+0krGluCJ6dA0wYYmRZEGpgOZSxxGNYTSmx+dSoPRrFvLX2Jh2Se16anoOkDEi
-    ufoLicenseKey: QVJmTnFVWC8vLy8vQUFBQUtDb3VURjkybGsrM3RCbUJNQll0N2I1d2Jsdy9zL01zalN2Sm4yY2hTOVp1MGRNT2MwVk1xODh3REVYWlZtQVJaUDl0QStvMFk5ZDdIK09td2hFU0FzbWZlcEV5blFPVnJrN1l3UXlQa2pjdlZlVFFoM3dZUS9RK3VUR3Q4THFrbFZDQVJ0cUhUVWNTU1JUVW82T1BOenBRbklnSmdNL3Q2K1lTclZVc01CM1VsR1h1aVBzNGJmTW8xVVBZZWUyb3lQVkh5VFhKODVyYmxGWVMxTW8wZ1RsWEJ4MElaOGRBMi9aVXNkOUg4RDFVQXlHbk01Q2hEMUlVV0hmYVBJMnlsK0Z2N25JblhoekMrZUJTSWJuWW8xSkNlOVFFM0F5TmdkL0NDblBQbngydDAwbmhvaExUOW00VUhVYTl0VTFiR2FsV2FJb1VxSUZXQnB6UU8xazdzU1IyVTVlL0F0Y2RvQTJoVDFQTVRHYUo=
+    ufoLicenseKey: QVM3dnVrNy8vLy8vQUFBQUtNWnJUVEliUjA1RWt6T0FNY1J5TkVKdTJjSmQxVUEyZVVEUFFXSGFjSmptTUtPdmtPcE9ZZTcyM1lWK2VNZWlqSmZvbzNNOXV1bzlkQWVZc0ZaVmtCRStlMmNaWGdZZjd2dnhPdGQ5TDBXbjdoeU9mNWxRS3UyNXpoMkVyYXh6Z1hnM2FVRmVOdlZBZWthTnA0M0o3RGdkOXJwaU8weEdscHFBSlhmZXlid3Vkd1FBNlg4NklKbDczMnlGZXR1b3ViUDhsZWNCUHpjSkh5QXhLTWlxd3laYlJHTzV5aHVNck4yWi82aWJKWXRTYUJPRlpudVJ6MWwvY3dkNjR4RUoxVTVVUTNvQlB4YWRtVVQxRVpCOUdCeUJKQ0xiejZNSDhBejIwTFVoeW9ydklVVGRSNmpoeU1NWVkwTGJGNXNhRWlRZjgwYk1LT1pLSHpYZ0NiT3pxL1NnZDh3c2ZvOXNabGFFRDlhWCt2bmI=
     delayedInitialization: 0
     cameraFocusModeSetting: 2
     cameraDeviceModeSetting: -1
@@ -24,20 +24,22 @@ MonoBehaviour:
     shareRecordingsInITunes: 0
     logLevel: 0
     version: 11.4.4
-    eulaAcceptedVersions: '{"Values":["11.4"]}'
+    eulaAcceptedVersions: '{"Values":["","11.4","0.0"]}'
   database:
     disableModelExtraction: 0
   plugins:
-    pluginDirectory: asset://Vuforia
+    pluginDirectory: Vuforia
   shaders:
     depthMaskShader: {fileID: 4800000, guid: 9894afa5f3a5e4bbca625981beb1b20e, type: 3}
     outlineShader: {fileID: 4800000, guid: 88d3b6b5cf364476ca39fcec255331b1, type: 3}
-    unlitTransparentShader: {fileID: 10750, guid: 0000000000000000f000000000000000, type: 0}
+    unlitTransparentShader: {fileID: 10750, guid: 0000000000000000f000000000000000,
+      type: 0}
   runtimeResources:
-    register: {fileID: 11400000, guid: 41fc44d3a90764cc7b50f1019f2d8310, type: 2}
+    register: {fileID: 11400000, guid: caeba6ecda451416c803389918ddea4a, type: 2}
   videoBackground:
     numDivisions: 2
-    videoBackgroundShader: {fileID: 4800000, guid: 144dfca22ac584ade9e538e24a5ddded, type: 3}
+    videoBackgroundShader: {fileID: 4800000, guid: 144dfca22ac584ade9e538e24a5ddded,
+      type: 3}
     unlitShader: {fileID: 10752, guid: 0000000000000000f000000000000000, type: 0}
     videoBackgroundEnabled: 1
   deviceTracker:
@@ -48,7 +50,8 @@ MonoBehaviour:
   playmode:
     mRecordingPath: 
     playModeType: 0
-    mSimulatorInputActionAsset: {fileID: -944628639613478452, guid: eae7022f5cfd04e8189b1f372421b225, type: 3}
+    mSimulatorInputActionAsset: {fileID: -944628639613478452, guid: eae7022f5cfd04e8189b1f372421b225,
+      type: 3}
   webcam:
     renderTextureLayer: 30
   packageInformation:

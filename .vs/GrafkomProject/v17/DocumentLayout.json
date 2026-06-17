@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Andi Mugni\\Tugas\\GrafkomProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A307B64-9B66-F263-F6E1-3C7B758990D1}|Assembly-CSharp.csproj|c:\\users\\andi mugni\\tugas\\grafkomproject\\assets\\interaksipeta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A307B64-9B66-F263-F6E1-3C7B758990D1}|Assembly-CSharp.csproj|solutionrelative:assets\\interaksipeta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A307B64-9B66-F263-F6E1-3C7B758990D1}|Assembly-CSharp.csproj|c:\\users\\andi mugni\\tugas\\grafkomproject\\assets\\infogedung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A307B64-9B66-F263-F6E1-3C7B758990D1}|Assembly-CSharp.csproj|solutionrelative:assets\\infogedung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InteraksiPeta.cs",
+              "DocumentMoniker": "C:\\Users\\Andi Mugni\\Tugas\\GrafkomProject\\Assets\\InteraksiPeta.cs",
+              "RelativeDocumentMoniker": "Assets\\InteraksiPeta.cs",
+              "ToolTip": "C:\\Users\\Andi Mugni\\Tugas\\GrafkomProject\\Assets\\InteraksiPeta.cs",
+              "RelativeToolTip": "Assets\\InteraksiPeta.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:12:40.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InfoGedung.cs",
+              "DocumentMoniker": "C:\\Users\\Andi Mugni\\Tugas\\GrafkomProject\\Assets\\InfoGedung.cs",
+              "RelativeDocumentMoniker": "Assets\\InfoGedung.cs",
+              "ToolTip": "C:\\Users\\Andi Mugni\\Tugas\\GrafkomProject\\Assets\\InfoGedung.cs",
+              "RelativeToolTip": "Assets\\InfoGedung.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:09:04.795Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

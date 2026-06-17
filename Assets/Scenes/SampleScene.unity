@@ -240,11 +240,11 @@ Transform:
   m_GameObject: {fileID: 84836506}
   serializedVersion: 2
   m_LocalRotation: {x: 0.40821788, y: -0.23456968, z: 0.10938163, w: 0.8754261}
-  m_LocalPosition: {x: -1.815, y: 3.047, z: 3.145}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -0.22021866, y: 0.3696745, z: 0.38158047}
+  m_LocalScale: {x: 0.12132605, y: 0.12132607, z: 0.12132607}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
 --- !u!43 &90610439
 Mesh:
@@ -804,9 +804,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 159445231}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.65737, y: 0, z: 0.03849}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.2010808, y: 0.000000059604645, z: 0.004668817}
+  m_LocalScale: {x: 0.12132605, y: 0.12132605, z: 0.12132605}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 392494262}
@@ -839,7 +839,7 @@ Transform:
   - {fileID: 695917520}
   - {fileID: 1120121156}
   - {fileID: 169736476}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &169736475
 GameObject:
@@ -1131,6 +1131,7 @@ GameObject:
   - component: {fileID: 222917837}
   - component: {fileID: 222917836}
   - component: {fileID: 222917835}
+  - component: {fileID: 222917839}
   m_Layer: 0
   m_Name: Adab & Humaniora
   m_TagString: Untagged
@@ -1184,7 +1185,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1225,12 +1226,28 @@ Transform:
   m_GameObject: {fileID: 222917834}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.16168414, z: -0, w: 0.98684263}
-  m_LocalPosition: {x: 1.829, y: 0.538, z: -0.012}
-  m_LocalScale: {x: 0.24159792, y: 1, z: 0.26610073}
+  m_LocalPosition: {x: 0.22190547, y: 0.065273404, z: -0.001455903}
+  m_LocalScale: {x: 0.029312124, y: 0.12132605, z: 0.032284956}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 18.609, z: 0}
+--- !u!114 &222917839
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 222917834}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Fak. Adab dan Humaniora
+  deskripsiGedung: Gedung utama untuk Fakultas Adab dan Humaniora, tempat dikelolanya
+    kegiatan akademik untuk jurusan sastra, sejarah, dan kebudayaan Islam. Gedung
+    ini menjadi pusat interaksi antara dosen dan mahasiswa di bidang ilmu humaniora.
 --- !u!1 &224458464
 GameObject:
   m_ObjectHideFlags: 0
@@ -1243,6 +1260,7 @@ GameObject:
   - component: {fileID: 224458467}
   - component: {fileID: 224458466}
   - component: {fileID: 224458465}
+  - component: {fileID: 224458469}
   m_Layer: 0
   m_Name: Mesjid
   m_TagString: Untagged
@@ -1296,7 +1314,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1337,12 +1355,28 @@ Transform:
   m_GameObject: {fileID: 224458464}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.20190676, z: -0, w: 0.97940475}
-  m_LocalPosition: {x: 1.876, y: 0.5, z: 1.861}
-  m_LocalScale: {x: 0.6816662, y: 1, z: 0.6960757}
+  m_LocalPosition: {x: 0.22760785, y: 0.060663104, z: 0.22578779}
+  m_LocalScale: {x: 0.082703866, y: 0.12132605, z: 0.08445212}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 23.297, z: 0}
+--- !u!114 &224458469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 224458464}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Masjid Ikomah
+  deskripsiGedung: Masjid adalah tempat ibadah utama umat Islam untuk melaksanakan
+    salat, sekaligus menjadi pusat kegiatan sosial dan pendidikan agama bagi masyarakat
+    muslim.
 --- !u!43 &244154001
 Mesh:
   m_ObjectHideFlags: 0
@@ -1660,6 +1694,96 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb977b126bc1b4f15813dcf9da9bb600, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.ProBuilder::UnityEngine.ProBuilder.PolyShape
+--- !u!1 &265819782
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 265819783}
+  - component: {fileID: 265819785}
+  - component: {fileID: 265819784}
+  m_Layer: 0
+  m_Name: Barcode Project Target Representation
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &265819783
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 265819782}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 980755072}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &265819784
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 265819782}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 664706447}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &265819785
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 265819782}
+  m_Mesh: {fileID: 1666649791}
 --- !u!1 &305199889
 GameObject:
   m_ObjectHideFlags: 0
@@ -1811,6 +1935,7 @@ GameObject:
   - component: {fileID: 312817434}
   - component: {fileID: 312817433}
   - component: {fileID: 312817432}
+  - component: {fileID: 312817436}
   m_Layer: 0
   m_Name: GOR
   m_TagString: Untagged
@@ -1864,7 +1989,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1905,12 +2030,29 @@ Transform:
   m_GameObject: {fileID: 312817431}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.1310611, z: -0, w: 0.9913743}
-  m_LocalPosition: {x: -0.211, y: 0.5, z: 0.269}
-  m_LocalScale: {x: 0.37067688, y: 1, z: 0.72054994}
+  m_LocalPosition: {x: -0.025599718, y: 0.060663104, z: 0.032636717}
+  m_LocalScale: {x: 0.044972766, y: 0.12132605, z: 0.08742148}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 15.062, z: 0}
+--- !u!114 &312817436
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 312817431}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Olahraga
+  deskripsiGedung: Gedung Olahraga (GOR) adalah fasilitas tertutup yang disediakan
+    kampus untuk mewadahi kegiatan fisik dan ekstrakurikuler di bidang olahraga.
+    Gedung ini bisa digunakan untuk bermain bulu tangkis, basket, voli, dan acara
+    kejuaraan mahasiswa.
 --- !u!1 &351110831
 GameObject:
   m_ObjectHideFlags: 0
@@ -2076,6 +2218,143 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &357873663
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 357873664}
+  - component: {fileID: 357873666}
+  - component: {fileID: 357873665}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &357873664
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 357873663}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 443581173}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &357873665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 357873663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Keluar
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4281479730
+  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &357873666
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 357873663}
+  m_CullTransparentMesh: 1
 --- !u!1 &365466310
 GameObject:
   m_ObjectHideFlags: 0
@@ -2354,6 +2633,139 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb977b126bc1b4f15813dcf9da9bb600, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.ProBuilder::UnityEngine.ProBuilder.PolyShape
+--- !u!1 &443581172
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 443581173}
+  - component: {fileID: 443581176}
+  - component: {fileID: 443581175}
+  - component: {fileID: 443581174}
+  m_Layer: 5
+  m_Name: Keluar
+  m_TagString: Untagged
+  m_Icon: {fileID: 7250588514170254948, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &443581173
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 443581172}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 357873664}
+  m_Father: {fileID: 1402959483}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -200, y: 85}
+  m_SizeDelta: {x: 160, y: 30}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &443581174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 443581172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 0.72156864, g: 0.72156864, b: 0.72156864, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 443581175}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 739231341}
+        m_TargetAssemblyTypeName: InteraksiPeta, Assembly-CSharp
+        m_MethodName: TutupPanelInformasi
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &443581175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 443581172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &443581176
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 443581172}
+  m_CullTransparentMesh: 1
 --- !u!1 &447742008
 GameObject:
   m_ObjectHideFlags: 0
@@ -2493,6 +2905,96 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb977b126bc1b4f15813dcf9da9bb600, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.ProBuilder::UnityEngine.ProBuilder.PolyShape
+--- !u!1 &483080408
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 483080411}
+  - component: {fileID: 483080410}
+  - component: {fileID: 483080409}
+  m_Layer: 0
+  m_Name: EventSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &483080409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 483080408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01614664b831546d2ae94a42149d80ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.UI.InputSystemUIInputModule
+  m_SendPointerHoverToParent: 1
+  m_MoveRepeatDelay: 0.5
+  m_MoveRepeatRate: 0.1
+  m_XRTrackingOrigin: {fileID: 0}
+  m_ActionsAsset: {fileID: -944628639613478452, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_PointAction: {fileID: -1654692200621890270, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_MoveAction: {fileID: -8784545083839296357, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_SubmitAction: {fileID: 392368643174621059, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_CancelAction: {fileID: 7727032971491509709, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_LeftClickAction: {fileID: 3001919216989983466, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_MiddleClickAction: {fileID: -2185481485913320682, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_RightClickAction: {fileID: -4090225696740746782, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_ScrollWheelAction: {fileID: 6240969308177333660, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_TrackedDevicePositionAction: {fileID: 6564999863303420839, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_TrackedDeviceOrientationAction: {fileID: 7970375526676320489, guid: ca9f5fa95ffab41fb9a615ab714db018,
+    type: 3}
+  m_DeselectOnBackgroundClick: 1
+  m_PointerBehavior: 0
+  m_CursorLockBehavior: 0
+  m_ScrollDeltaPerTick: 6
+--- !u!114 &483080410
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 483080408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventSystem
+  m_FirstSelected: {fileID: 0}
+  m_sendNavigationEvents: 1
+  m_DragThreshold: 10
+--- !u!4 &483080411
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 483080408}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &495925995
 GameObject:
   m_ObjectHideFlags: 0
@@ -2505,6 +3007,7 @@ GameObject:
   - component: {fileID: 495925998}
   - component: {fileID: 495925997}
   - component: {fileID: 495925996}
+  - component: {fileID: 495926000}
   m_Layer: 0
   m_Name: Lab Sains Terpadu
   m_TagString: Untagged
@@ -2558,7 +3061,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2599,12 +3102,29 @@ Transform:
   m_GameObject: {fileID: 495925995}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.27915284, z: -0, w: 0.96024674}
-  m_LocalPosition: {x: 0.271, y: 0.52, z: 3.085}
-  m_LocalScale: {x: 0.92682004, y: 1, z: 0.38798603}
+  m_LocalPosition: {x: 0.03287947, y: 0.06308961, z: 0.37429088}
+  m_LocalScale: {x: 0.112447426, y: 0.12132605, z: 0.047072817}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 32.419, z: 0}
+--- !u!114 &495926000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 495925995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: H. Gedung Solahuddin Sanusi (Lab. Terpadu)
+  deskripsiGedung: Laboratorium Terpadu ini adalah fasilitas riset dan praktikum
+    yang digunakan lintas fakultas, khususnya untuk disiplin ilmu eksakta. Gedung
+    ini dilengkapi dengan berbagai peralatan laboratorium mutakhir untuk mendukung
+    eksperimen sains dan teknologi.
 --- !u!1 &511094990
 GameObject:
   m_ObjectHideFlags: 0
@@ -2617,6 +3137,7 @@ GameObject:
   - component: {fileID: 511094993}
   - component: {fileID: 511094992}
   - component: {fileID: 511094991}
+  - component: {fileID: 511094995}
   m_Layer: 0
   m_Name: Rektorat
   m_TagString: Untagged
@@ -2670,7 +3191,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2711,12 +3232,64 @@ Transform:
   m_GameObject: {fileID: 511094990}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.16898656, z: -0, w: 0.98561835}
-  m_LocalPosition: {x: 3.58, y: 1.02, z: 3.84}
-  m_LocalScale: {x: 0.32371587, y: 2.0330822, z: 0.6946513}
+  m_LocalPosition: {x: 0.4343475, y: 0.123752534, z: 0.46589202}
+  m_LocalScale: {x: 0.039275173, y: 0.24666584, z: 0.084279306}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: -19.458, z: 0}
+--- !u!114 &511094995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 511094990}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung O. Djauharuddin Ar (Rektorat)
+  deskripsiGedung: Gedung ini merupakan pusat administrasi dan kepemimpinan utama
+    universitas. Di sinilah rektor, wakil rektor, dan jajaran pimpinan universitas
+    berkantor untuk mengurus kebijakan, tata kelola, dan operasional kampus secara
+    keseluruhan.
+--- !u!21 &513491657
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 'Barcode ProjectMaterial
+
+    50142'
+  m_Shader: {fileID: 10752, guid: 0000000000000000f000000000000000, type: 0}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 59c2060ba6a16f84b8355629518d276f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats: []
+    m_Colors:
+    - _Color: {r: 0.82089555, g: 0.82089555, b: 0.82089555, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &517565481
 GameObject:
   m_ObjectHideFlags: 0
@@ -2729,6 +3302,7 @@ GameObject:
   - component: {fileID: 517565484}
   - component: {fileID: 517565483}
   - component: {fileID: 517565482}
+  - component: {fileID: 517565486}
   m_Layer: 0
   m_Name: Asrama Putri
   m_TagString: Untagged
@@ -2782,7 +3356,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2823,12 +3397,29 @@ Transform:
   m_GameObject: {fileID: 517565481}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.47707546, z: -0, w: 0.8788623}
-  m_LocalPosition: {x: -0.402, y: 0.537, z: -3.198}
-  m_LocalScale: {x: 0.77034, y: 1, z: 0.44202864}
+  m_LocalPosition: {x: -0.04877293, y: 0.06515217, z: -0.3880007}
+  m_LocalScale: {x: 0.09346231, y: 0.12132605, z: 0.053629592}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: -56.989, z: 0}
+--- !u!114 &517565486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 517565481}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Asrama Putri
+  deskripsiGedung: Gedung-gedung ini berfungsi sebagai tempat tinggal (asrama atau
+    ma'had) bagi para mahasiswa dan mahasiswi selama menempuh pendidikan. Biasanya,
+    asrama ini diwajibkan bagi mahasiswa baru atau mereka yang mengikuti program
+    pembinaan keagamaan intensif.
 --- !u!1 &558148233
 GameObject:
   m_ObjectHideFlags: 0
@@ -3158,6 +3749,7 @@ GameObject:
   - component: {fileID: 640265401}
   - component: {fileID: 640265400}
   - component: {fileID: 640265399}
+  - component: {fileID: 640265403}
   m_Layer: 0
   m_Name: Abjan
   m_TagString: Untagged
@@ -3211,7 +3803,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3252,12 +3844,119 @@ Transform:
   m_GameObject: {fileID: 640265398}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.5645282, z: -0, w: 0.8254138}
-  m_LocalPosition: {x: 2.935, y: 0.285, z: 2.478}
-  m_LocalScale: {x: 0.46350622, y: 0.53214, z: 0.5146546}
+  m_LocalPosition: {x: 0.3560921, y: 0.034577966, z: 0.30064598}
+  m_LocalScale: {x: 0.056235377, y: 0.06456245, z: 0.062441014}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 68.739, z: 0}
+--- !u!114 &640265403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 640265398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Abjan Soelaiman (Auditorium)
+  deskripsiGedung: Auditorium ini difungsikan sebagai ruang pertemuan utama untuk
+    acara-acara besar dan resmi universitas. Kegiatan seperti prosesi wisuda, seminar
+    nasional/internasional, kuliah umum, dan upacara kebesaran kampus sering diselenggarakan
+    di gedung ini.
+--- !u!1 &644213779
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 644213780}
+  - component: {fileID: 644213782}
+  - component: {fileID: 644213781}
+  m_Layer: 0
+  m_Name: Barcode Project Target Representation
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &644213780
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 644213779}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 980755072}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &644213781
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 644213779}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 1774629503}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &644213782
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 644213779}
+  m_Mesh: {fileID: 988227629}
 --- !u!43 &644609021
 Mesh:
   m_ObjectHideFlags: 0
@@ -3614,6 +4313,41 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!21 &664706447
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 'Barcode ProjectMaterial
+
+    50142'
+  m_Shader: {fileID: 10752, guid: 0000000000000000f000000000000000, type: 0}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 59c2060ba6a16f84b8355629518d276f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats: []
+    m_Colors:
+    - _Color: {r: 0.82089555, g: 0.82089555, b: 0.82089555, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!43 &665860755
 Mesh:
   m_ObjectHideFlags: 0
@@ -3804,6 +4538,7 @@ GameObject:
   - component: {fileID: 695225354}
   - component: {fileID: 695225353}
   - component: {fileID: 695225352}
+  - component: {fileID: 695225356}
   m_Layer: 0
   m_Name: Lab Dakwah
   m_TagString: Untagged
@@ -3857,7 +4592,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3898,12 +4633,29 @@ Transform:
   m_GameObject: {fileID: 695225351}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.21939267, z: -0, w: 0.9756367}
-  m_LocalPosition: {x: 0.951, y: 0.537, z: -0.107}
-  m_LocalScale: {x: 0.60021037, y: 1, z: 0.19632813}
+  m_LocalPosition: {x: 0.11538124, y: 0.06515217, z: -0.012981884}
+  m_LocalScale: {x: 0.07282114, y: 0.12132605, z: 0.023819715}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 25.347, z: 0}
+--- !u!114 &695225356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 695225351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Lab. Dakwah
+  deskripsiGedung: Gedung ini dikhususkan sebagai fasilitas praktik bagi mahasiswa
+    Fakultas Dakwah dan Komunikasi. Biasanya dilengkapi dengan studio penyiaran (radio/TV),
+    ruang simulasi komunikasi, dan alat-alat jurnalistik untuk mengasah keterampilan
+    praktis mahasiswa.
 --- !u!1 &695917519
 GameObject:
   m_ObjectHideFlags: 0
@@ -4043,6 +4795,184 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb977b126bc1b4f15813dcf9da9bb600, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.ProBuilder::UnityEngine.ProBuilder.PolyShape
+--- !u!43 &721285455
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ImageTargetMesh50142
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 6
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 4
+    localAABB:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0.1, y: 0, z: 0.1}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 000001000200020001000300
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 4
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 128
+    _typelessdata: cdccccbd00000000cdccccbd000000000000803f000000000000000000000000cdccccbd00000000cdcccc3d000000000000803f00000000000000000000803fcdcccc3d00000000cdccccbd000000000000803f000000000000803f00000000cdcccc3d00000000cdcccc3d000000000000803f000000000000803f0000803f
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0.1, y: 0, z: 0.1}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
 --- !u!43 &726694711
 Mesh:
   m_ObjectHideFlags: 0
@@ -4221,6 +5151,54 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &739231340
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 739231342}
+  - component: {fileID: 739231341}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &739231341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 739231340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a9943aaad349df4ab3ebbd7f13ed1e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteraksiPeta
+  arCamera: {fileID: 351110836}
+  panelUI: {fileID: 1402959482}
+  teksJudulUI: {fileID: 1673842356}
+  teksDeskripsiUI: {fileID: 1605923996}
+--- !u!4 &739231342
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 739231340}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.0093, y: 1.1224, z: 0.55349}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &812093491
 GameObject:
   m_ObjectHideFlags: 0
@@ -4372,6 +5350,7 @@ GameObject:
   - component: {fileID: 813003406}
   - component: {fileID: 813003405}
   - component: {fileID: 813003404}
+  - component: {fileID: 813003408}
   m_Layer: 0
   m_Name: Saintek
   m_TagString: Untagged
@@ -4425,7 +5404,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4466,12 +5445,29 @@ Transform:
   m_GameObject: {fileID: 813003403}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.23804338, z: -0, w: 0.9712545}
-  m_LocalPosition: {x: 0.195, y: 0.48, z: 1.223}
-  m_LocalScale: {x: 0.95532, y: 1, z: 0.43569583}
+  m_LocalPosition: {x: 0.023658752, y: 0.05823648, z: 0.1483818}
+  m_LocalScale: {x: 0.115905195, y: 0.12132605, z: 0.05286126}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 27.542, z: 0}
+--- !u!114 &813003408
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 813003403}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Fak. Sains dan Teknologi
+  deskripsiGedung: Ini adalah gedung dekanat dan pusat tata usaha untuk Fakultas
+    Sains dan Teknologi (FST). Gedung ini menjadi pusat koordinasi administrasi untuk
+    jurusan-jurusan seperti matematika, biologi, fisika, kimia, teknik informatika,
+    dan agroteknologi.
 --- !u!1 &830677773
 GameObject:
   m_ObjectHideFlags: 0
@@ -4622,7 +5618,8 @@ GameObject:
   - component: {fileID: 892304978}
   - component: {fileID: 892304977}
   - component: {fileID: 892304976}
-  - component: {fileID: 892304975}
+  - component: {fileID: 892304980}
+  - component: {fileID: 892304979}
   m_Layer: 0
   m_Name: Perpustakaan
   m_TagString: Untagged
@@ -4630,27 +5627,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!65 &892304975
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 892304974}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1.7563379, z: 1}
-  m_Center: {x: 0, y: 0.37816942, z: 0}
 --- !u!23 &892304976
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -4676,7 +5652,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4717,12 +5693,50 @@ Transform:
   m_GameObject: {fileID: 892304974}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.56726813, z: -0, w: 0.8235332}
-  m_LocalPosition: {x: 2.576, y: 0.503, z: 1.409}
-  m_LocalScale: {x: 0.84718657, y: 1, z: 0.5671011}
+  m_LocalPosition: {x: 0.312536, y: 0.06102705, z: 0.17094842}
+  m_LocalScale: {x: 0.10278581, y: 0.12132605, z: 0.06880414}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: -69.12, z: 0}
+--- !u!114 &892304979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 892304974}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Perpustakaan
+  deskripsiGedung: Gedung ini adalah perpustakaan pusat atau universitas. Fasilitas
+    ini menyediakan koleksi buku, jurnal, referensi akademik, ruang baca, dan ruang
+    diskusi yang digunakan oleh seluruh sivitas akademika untuk keperluan studi dan
+    penelitian.
+--- !u!65 &892304980
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 892304974}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.99999994, y: 1, z: 1.0000001}
+  m_Center: {x: 0, y: -0.0000009536743, z: 0}
 --- !u!1 &925441884
 GameObject:
   m_ObjectHideFlags: 0
@@ -4735,6 +5749,7 @@ GameObject:
   - component: {fileID: 925441887}
   - component: {fileID: 925441886}
   - component: {fileID: 925441885}
+  - component: {fileID: 925441889}
   m_Layer: 0
   m_Name: Ilmu Sosial & Politik
   m_TagString: Untagged
@@ -4788,7 +5803,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4829,12 +5844,29 @@ Transform:
   m_GameObject: {fileID: 925441884}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.5562407, z: -0, w: 0.8310213}
-  m_LocalPosition: {x: 2.63, y: 0.5, z: 3.26}
-  m_LocalScale: {x: 0.47272, y: 1, z: 0.6556303}
+  m_LocalPosition: {x: 0.31908762, y: 0.060663104, z: 0.39552295}
+  m_LocalScale: {x: 0.05735325, y: 0.12132605, z: 0.07954504}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 67.592, z: 0}
+--- !u!114 &925441889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 925441884}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Fak. Ilmu Sosial dan Ilmu Politik
+  deskripsiGedung: Ini adalah gedung utama Fakultas Ilmu Sosial dan Ilmu Politik
+    (FISIP). Gedung ini digunakan untuk kegiatan dekanat, tata usaha fakultas, ruang
+    dosen, serta pusat kegiatan akademik bagi mahasiswa jurusan sosiologi, ilmu politik,
+    dan administrasi publik.
 --- !u!1 &961862170
 GameObject:
   m_ObjectHideFlags: 0
@@ -4847,6 +5879,7 @@ GameObject:
   - component: {fileID: 961862173}
   - component: {fileID: 961862172}
   - component: {fileID: 961862171}
+  - component: {fileID: 961862175}
   m_Layer: 0
   m_Name: Psikologi
   m_TagString: Untagged
@@ -4900,7 +5933,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4941,12 +5974,28 @@ Transform:
   m_GameObject: {fileID: 961862170}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.16168414, z: -0, w: 0.98684263}
-  m_LocalPosition: {x: 2.581, y: 0.538, z: 0.305}
-  m_LocalScale: {x: 0.60915, y: 1, z: 0.569}
+  m_LocalPosition: {x: 0.31314266, y: 0.065273404, z: 0.037004456}
+  m_LocalScale: {x: 0.07390577, y: 0.12132605, z: 0.06903453}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 18.609, z: 0}
+--- !u!114 &961862175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961862170}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Fakultas Psikologi
+  deskripsiGedung: Gedung ini merupakan pusat operasional untuk Fakultas Psikologi.
+    Di sini terdapat kantor dekanat, ruang administrasi, ruang dosen, serta fasilitas
+    pendukung lainnya untuk mahasiswa yang mempelajari ilmu perilaku dan mental manusia.
 --- !u!1 &966672688
 GameObject:
   m_ObjectHideFlags: 0
@@ -4959,6 +6008,7 @@ GameObject:
   - component: {fileID: 966672691}
   - component: {fileID: 966672690}
   - component: {fileID: 966672689}
+  - component: {fileID: 966672693}
   m_Layer: 0
   m_Name: Syarhum
   m_TagString: Untagged
@@ -5012,7 +6062,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5053,12 +6103,28 @@ Transform:
   m_GameObject: {fileID: 966672688}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.1254266, z: -0, w: 0.9921029}
-  m_LocalPosition: {x: 0.227, y: 0.508, z: 0.05685}
-  m_LocalScale: {x: 0.33788, y: 1, z: 1}
+  m_LocalPosition: {x: 0.02754116, y: 0.061633706, z: 0.00689739}
+  m_LocalScale: {x: 0.04099365, y: 0.12132605, z: 0.12132605}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 14.411, z: 0}
+--- !u!114 &966672693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 966672688}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Fak. Syariah dan Hukum
+  deskripsiGedung: Merupakan gedung utama bagi Fakultas Syariah dan Hukum. Fasilitas
+    ini digunakan untuk urusan dekanat, administrasi, dan ruang dosen yang berfokus
+    pada kajian hukum Islam, hukum pidana/perdata, dan ilmu hukum tata negara.
 --- !u!1 &980755068
 GameObject:
   m_ObjectHideFlags: 0
@@ -5158,8 +6224,8 @@ Transform:
   m_GameObject: {fileID: 980755068}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 1.5967, y: 0.89636, z: 0.13558}
+  m_LocalScale: {x: 0.9148074, y: 0.9148074, z: 0.9148074}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 892304978}
@@ -5190,6 +6256,11 @@ Transform:
   - {fileID: 1473606151}
   - {fileID: 1178918972}
   - {fileID: 222917838}
+  - {fileID: 84836509}
+  - {fileID: 159445232}
+  - {fileID: 644213780}
+  - {fileID: 265819783}
+  - {fileID: 2118833303}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &980755073
@@ -5211,6 +6282,184 @@ MonoBehaviour:
   mCastedBehaviour: {fileID: 980755071}
   mMeshFilter: {fileID: 0}
   mMeshRenderer: {fileID: 0}
+--- !u!43 &988227629
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ImageTargetMesh50142
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 6
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 4
+    localAABB:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0.1, y: 0, z: 0.1}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 000001000200020001000300
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 4
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 128
+    _typelessdata: cdccccbd00000000cdccccbd000000000000803f000000000000000000000000cdccccbd00000000cdcccc3d000000000000803f00000000000000000000803fcdcccc3d00000000cdccccbd000000000000803f000000000000803f00000000cdcccc3d00000000cdcccc3d000000000000803f000000000000803f0000803f
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0.1, y: 0, z: 0.1}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
 --- !u!43 &1007944580
 Mesh:
   m_ObjectHideFlags: 0
@@ -6035,6 +7284,7 @@ GameObject:
   - component: {fileID: 1061843228}
   - component: {fileID: 1061843227}
   - component: {fileID: 1061843226}
+  - component: {fileID: 1061843230}
   m_Layer: 0
   m_Name: Gedung Kuliah Dakom
   m_TagString: Untagged
@@ -6088,7 +7338,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6129,12 +7379,28 @@ Transform:
   m_GameObject: {fileID: 1061843225}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.1656975, z: -0, w: 0.9861766}
-  m_LocalPosition: {x: 0.56, y: 0.537, z: -1.646}
-  m_LocalScale: {x: 0.77034, y: 1, z: 0.3049}
+  m_LocalPosition: {x: 0.06794274, y: 0.06515217, z: -0.19970268}
+  m_LocalScale: {x: 0.09346231, y: 0.12132605, z: 0.03699231}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 19.076, z: 0}
+--- !u!114 &1061843230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1061843225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Fak. Dakwah dan Komunikasi
+  deskripsiGedung: Ini adalah pusat administrasi dan dekanat Fakultas Dakwah dan
+    Komunikasi. Gedung ini mengatur kegiatan akademik untuk disiplin ilmu yang berkaitan
+    dengan penyiaran, jurnalistik, manajemen dakwah, dan komunikasi penyiaran Islam.
 --- !u!43 &1097093986
 Mesh:
   m_ObjectHideFlags: 0
@@ -6781,6 +8047,7 @@ GameObject:
   - component: {fileID: 1172185740}
   - component: {fileID: 1172185739}
   - component: {fileID: 1172185738}
+  - component: {fileID: 1172185742}
   m_Layer: 0
   m_Name: gedung kuliah Dakom
   m_TagString: Untagged
@@ -6834,7 +8101,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6875,12 +8142,26 @@ Transform:
   m_GameObject: {fileID: 1172185737}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.1656975, z: -0, w: 0.9861766}
-  m_LocalPosition: {x: 0.787, y: 0.537, z: -0.584}
-  m_LocalScale: {x: 0.77034, y: 1, z: 0.3049}
+  m_LocalPosition: {x: 0.09548378, y: 0.06515217, z: -0.0708544}
+  m_LocalScale: {x: 0.09346231, y: 0.12132605, z: 0.03699231}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 19.076, z: 0}
+--- !u!114 &1172185742
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1172185737}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Perkuliahan
+  deskripsiGedung: 
 --- !u!1 &1178918968
 GameObject:
   m_ObjectHideFlags: 0
@@ -6893,6 +8174,7 @@ GameObject:
   - component: {fileID: 1178918971}
   - component: {fileID: 1178918970}
   - component: {fileID: 1178918969}
+  - component: {fileID: 1178918973}
   m_Layer: 0
   m_Name: Lecture Hall
   m_TagString: Untagged
@@ -6946,7 +8228,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6987,12 +8269,28 @@ Transform:
   m_GameObject: {fileID: 1178918968}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.16168414, z: -0, w: 0.98684263}
-  m_LocalPosition: {x: 1.797, y: 0.538, z: 0.748}
-  m_LocalScale: {x: 0.72300565, y: 1, z: 0.47277075}
+  m_LocalPosition: {x: 0.21802294, y: 0.065273404, z: 0.0907519}
+  m_LocalScale: {x: 0.08771943, y: 0.12132605, z: 0.05735941}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 18.609, z: 0}
+--- !u!114 &1178918973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1178918968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Lecture Hall
+  deskripsiGedung: Gedung ini merupakan kompleks ruang kuliah umum atau ruang kuliah
+    bersama. Gedung ini memuat banyak ruang kelas yang dapat digunakan oleh mahasiswa
+    dari berbagai fakultas untuk melaksanakan kegiatan belajar mengajar sehari-hari.
 --- !u!1 &1200312732
 GameObject:
   m_ObjectHideFlags: 0
@@ -7956,6 +9254,7 @@ GameObject:
   - component: {fileID: 1339639849}
   - component: {fileID: 1339639848}
   - component: {fileID: 1339639847}
+  - component: {fileID: 1339639851}
   m_Layer: 0
   m_Name: Anwar Musyadad
   m_TagString: Untagged
@@ -8009,7 +9308,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8050,12 +9349,28 @@ Transform:
   m_GameObject: {fileID: 1339639846}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.17174605, z: -0, w: 0.9851413}
-  m_LocalPosition: {x: -0.144, y: 0.51, z: 2.31}
-  m_LocalScale: {x: 0.82215756, y: 1, z: 0.8940204}
+  m_LocalPosition: {x: -0.017470837, y: 0.061876297, z: 0.28026322}
+  m_LocalScale: {x: 0.09974914, y: 0.12132605, z: 0.108467974}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 19.779, z: 0}
+--- !u!114 &1339639851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1339639846}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Anwar Musaddad (Aula Multipurpose)
+  deskripsiGedung: Aula serbaguna ini memiliki kapasitas besar yang dirancang untuk
+    mewadahi berbagai kegiatan kampus. Selain acara resmi, gedung ini sering digunakan
+    untuk acara kemahasiswaan, pentas seni, pameran, dan pertemuan akbar lainnya.
 --- !u!43 &1358537338
 Mesh:
   m_ObjectHideFlags: 0
@@ -8385,6 +9700,7 @@ GameObject:
   - component: {fileID: 1402282803}
   - component: {fileID: 1402282802}
   - component: {fileID: 1402282801}
+  - component: {fileID: 1402282805}
   m_Layer: 0
   m_Name: Aljamiah
   m_TagString: Untagged
@@ -8438,7 +9754,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8479,12 +9795,107 @@ Transform:
   m_GameObject: {fileID: 1402282800}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.1797465, z: -0, w: 0.983713}
-  m_LocalPosition: {x: 3.19, y: 0.5, z: 3.61}
-  m_LocalScale: {x: 0.4115195, y: 1, z: 0.5063944}
+  m_LocalPosition: {x: 0.38703012, y: 0.060663104, z: 0.43798703}
+  m_LocalScale: {x: 0.04992804, y: 0.12132605, z: 0.061438836}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: -20.71, z: 0}
+--- !u!114 &1402282805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1402282800}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Al-Jamiah
+  deskripsiGedung: Gedung ini umumnya difungsikan sebagai pusat layanan administrasi
+    akademik dan kemahasiswaan tingkat universitas. Berbagai urusan birokrasi, informasi
+    terpadu, dan pelayanan administrasi pusat untuk mahasiswa dan staf dilakukan
+    di sini.
+--- !u!1 &1402959482
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1402959483}
+  - component: {fileID: 1402959485}
+  - component: {fileID: 1402959484}
+  m_Layer: 5
+  m_Name: PanelInfoGedung
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1402959483
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1402959482}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1673842355}
+  - {fileID: 1605923995}
+  - {fileID: 443581173}
+  m_Father: {fileID: 1959334210}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1402959484
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1402959482}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.392}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1402959485
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1402959482}
+  m_CullTransparentMesh: 1
 --- !u!1 &1410977836
 GameObject:
   m_ObjectHideFlags: 0
@@ -9270,6 +10681,7 @@ GameObject:
   - component: {fileID: 1448312750}
   - component: {fileID: 1448312749}
   - component: {fileID: 1448312748}
+  - component: {fileID: 1448312752}
   m_Layer: 0
   m_Name: Ushuluddin
   m_TagString: Untagged
@@ -9323,7 +10735,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -9364,12 +10776,28 @@ Transform:
   m_GameObject: {fileID: 1448312747}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.16996013, z: -0, w: 0.985451}
-  m_LocalPosition: {x: 1.291, y: 0.5, z: 2.721}
-  m_LocalScale: {x: 0.64475745, y: 1, z: 0.49160275}
+  m_LocalPosition: {x: 0.15663207, y: 0.060663104, z: 0.33012822}
+  m_LocalScale: {x: 0.07822587, y: 0.12132605, z: 0.05964422}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: -19.571, z: 0}
+--- !u!114 &1448312752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1448312747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Fak. Ushuluddin
+  deskripsiGedung: Ini merupakan pusat kegiatan bagi Fakultas Ushuluddin, fakultas
+    yang mendalami ilmu-ilmu dasar keislaman seperti tafsir, hadis, akidah, dan filsafat.
+    Gedung ini melayani administrasi akademik dan kegiatan dosen fakultas tersebut.
 --- !u!1 &1473606147
 GameObject:
   m_ObjectHideFlags: 0
@@ -9382,6 +10810,7 @@ GameObject:
   - component: {fileID: 1473606150}
   - component: {fileID: 1473606149}
   - component: {fileID: 1473606148}
+  - component: {fileID: 1473606152}
   m_Layer: 0
   m_Name: LC
   m_TagString: Untagged
@@ -9435,7 +10864,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -9476,12 +10905,29 @@ Transform:
   m_GameObject: {fileID: 1473606147}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.16168414, z: -0, w: 0.98684263}
-  m_LocalPosition: {x: 1.176, y: 0.538, z: 1.167}
-  m_LocalScale: {x: 0.4883434, y: 1, z: 0.47277075}
+  m_LocalPosition: {x: 0.14267957, y: 0.065273404, z: 0.1415875}
+  m_LocalScale: {x: 0.05924878, y: 0.12132605, z: 0.05735941}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 18.609, z: 0}
+--- !u!114 &1473606152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1473606147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: K. Gedung Language Centre
+  deskripsiGedung: Pusat Bahasa atau Language Centre difungsikan untuk pelatihan,
+    kursus, dan pengujian kemampuan bahasa asing (seperti bahasa Arab dan bahasa
+    Inggris). Fasilitas ini melayani tes standar seperti TOEFL/TOAFL yang menjadi
+    syarat akademik mahasiswa.
 --- !u!43 &1518125413
 Mesh:
   m_ObjectHideFlags: 0
@@ -9672,6 +11118,7 @@ GameObject:
   - component: {fileID: 1544438906}
   - component: {fileID: 1544438905}
   - component: {fileID: 1544438904}
+  - component: {fileID: 1544438908}
   m_Layer: 0
   m_Name: Ekonomi Bisnis Islam
   m_TagString: Untagged
@@ -9725,7 +11172,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -9766,12 +11213,29 @@ Transform:
   m_GameObject: {fileID: 1544438903}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.18385942, z: -0, w: 0.9829526}
-  m_LocalPosition: {x: 1.97, y: 0.52, z: 2.99}
-  m_LocalScale: {x: 0.62174004, y: 1, z: 0.34743}
+  m_LocalPosition: {x: 0.23901248, y: 0.06308961, z: 0.3627649}
+  m_LocalScale: {x: 0.075433254, y: 0.12132605, z: 0.04215231}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: -21.189, z: 0}
+--- !u!114 &1544438908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1544438903}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Fak. Ekonomi dan Bisnis Islam
+  deskripsiGedung: Gedung ini adalah pusat kegiatan untuk Fakultas Ekonomi dan Bisnis
+    Islam (FEBI). Di dalamnya terdapat ruang manajemen fakultas, ruang dosen, serta
+    fasilitas yang menunjang pembelajaran di bidang ekonomi syariah, manajemen, dan
+    akuntansi.
 --- !u!43 &1575641153
 Mesh:
   m_ObjectHideFlags: 0
@@ -9950,6 +11414,144 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1605923994
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1605923995}
+  - component: {fileID: 1605923997}
+  - component: {fileID: 1605923996}
+  m_Layer: 5
+  m_Name: Deskripsi
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1605923995
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1605923994}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1402959483}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -14}
+  m_SizeDelta: {x: 500, y: 120}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1605923996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1605923994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Gedung rektorat adalah pusat administrasi dan manajemen tertinggi di sebuah
+    perguruan tinggi
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 20
+  m_fontSizeBase: 20
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1605923997
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1605923994}
+  m_CullTransparentMesh: 1
 --- !u!1 &1607338739
 GameObject:
   m_ObjectHideFlags: 0
@@ -9962,6 +11564,7 @@ GameObject:
   - component: {fileID: 1607338742}
   - component: {fileID: 1607338741}
   - component: {fileID: 1607338740}
+  - component: {fileID: 1607338744}
   m_Layer: 0
   m_Name: Syarhum
   m_TagString: Untagged
@@ -10015,7 +11618,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10056,12 +11659,28 @@ Transform:
   m_GameObject: {fileID: 1607338739}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.79824203, z: -0, w: 0.6023368}
-  m_LocalPosition: {x: 0.783, y: 0.537, z: 0.426}
-  m_LocalScale: {x: 0.5242958, y: 1, z: 0.19632816}
+  m_LocalPosition: {x: 0.09499824, y: 0.06515217, z: 0.051684916}
+  m_LocalScale: {x: 0.06361074, y: 0.12132605, z: 0.02381972}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 105.925, z: 0}
+--- !u!114 &1607338744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1607338739}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Fak. Syariah dan Hukum
+  deskripsiGedung: Merupakan gedung utama bagi Fakultas Syariah dan Hukum. Fasilitas
+    ini digunakan untuk urusan dekanat, administrasi, dan ruang dosen yang berfokus
+    pada kajian hukum Islam, hukum pidana/perdata, dan ilmu hukum tata negara.
 --- !u!43 &1615490852
 Mesh:
   m_ObjectHideFlags: 0
@@ -10252,6 +11871,7 @@ GameObject:
   - component: {fileID: 1658863774}
   - component: {fileID: 1658863773}
   - component: {fileID: 1658863772}
+  - component: {fileID: 1658863776}
   m_Layer: 0
   m_Name: SC
   m_TagString: Untagged
@@ -10305,7 +11925,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10346,12 +11966,207 @@ Transform:
   m_GameObject: {fileID: 1658863771}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.1656975, z: -0, w: 0.9861766}
-  m_LocalPosition: {x: 0.255, y: 0.537, z: -2.527}
-  m_LocalScale: {x: 0.77034, y: 1, z: 0.3819482}
+  m_LocalPosition: {x: 0.030938268, y: 0.06515217, z: -0.3065909}
+  m_LocalScale: {x: 0.09346231, y: 0.12132605, z: 0.046340276}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 19.076, z: 0}
+--- !u!114 &1658863776
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1658863771}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Student Centre
+  deskripsiGedung: Gedung ini adalah pusat kegiatan kemahasiswaan. Di sinilah letak
+    sekretariat berbagai organisasi mahasiswa, seperti Badan Eksekutif Mahasiswa
+    (BEM), Senat Mahasiswa, dan Unit Kegiatan Mahasiswa (UKM) untuk berdiskusi dan
+    menjalankan program kerja mereka.
+--- !u!43 &1666649791
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ImageTargetMesh50142
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 6
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 4
+    localAABB:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0.1, y: 0, z: 0.1}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 000001000200020001000300
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 4
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 128
+    _typelessdata: cdccccbd00000000cdccccbd000000000000803f000000000000000000000000cdccccbd00000000cdcccc3d000000000000803f00000000000000000000803fcdcccc3d00000000cdccccbd000000000000803f000000000000803f00000000cdcccc3d00000000cdcccc3d000000000000803f000000000000803f0000803f
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0.1, y: 0, z: 0.1}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
 --- !u!1 &1668928126
 GameObject:
   m_ObjectHideFlags: 0
@@ -10491,6 +12306,143 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb977b126bc1b4f15813dcf9da9bb600, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.ProBuilder::UnityEngine.ProBuilder.PolyShape
+--- !u!1 &1673842354
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1673842355}
+  - component: {fileID: 1673842357}
+  - component: {fileID: 1673842356}
+  m_Layer: 5
+  m_Name: Judul
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1673842355
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1673842354}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1402959483}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 91, y: 75}
+  m_SizeDelta: {x: 400, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1673842356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1673842354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Rektorat
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 26
+  m_fontSizeBase: 26
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1673842357
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1673842354}
+  m_CullTransparentMesh: 1
 --- !u!43 &1701518329
 Mesh:
   m_ObjectHideFlags: 0
@@ -10986,6 +12938,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb977b126bc1b4f15813dcf9da9bb600, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.ProBuilder::UnityEngine.ProBuilder.PolyShape
+--- !u!21 &1774629503
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 'Barcode ProjectMaterial
+
+    50142'
+  m_Shader: {fileID: 10752, guid: 0000000000000000f000000000000000, type: 0}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 5
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 59c2060ba6a16f84b8355629518d276f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats: []
+    m_Colors:
+    - _Color: {r: 0.82089555, g: 0.82089555, b: 0.82089555, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1777436655
 GameObject:
   m_ObjectHideFlags: 0
@@ -11137,6 +13124,7 @@ GameObject:
   - component: {fileID: 1781002323}
   - component: {fileID: 1781002322}
   - component: {fileID: 1781002321}
+  - component: {fileID: 1781002325}
   m_Layer: 0
   m_Name: Gedung Kuliah A&H
   m_TagString: Untagged
@@ -11190,7 +13178,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -11231,12 +13219,26 @@ Transform:
   m_GameObject: {fileID: 1781002320}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.1656975, z: -0, w: 0.9861766}
-  m_LocalPosition: {x: 0.415, y: 0.537, z: -2.066}
-  m_LocalScale: {x: 0.77034, y: 1, z: 0.3049}
+  m_LocalPosition: {x: 0.050350428, y: 0.06515217, z: -0.2506596}
+  m_LocalScale: {x: 0.09346231, y: 0.12132605, z: 0.03699231}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 19.076, z: 0}
+--- !u!114 &1781002325
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1781002320}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Perkuliahan
+  deskripsiGedung: 
 --- !u!1 &1785213267
 GameObject:
   m_ObjectHideFlags: 0
@@ -11249,6 +13251,7 @@ GameObject:
   - component: {fileID: 1785213270}
   - component: {fileID: 1785213269}
   - component: {fileID: 1785213268}
+  - component: {fileID: 1785213272}
   m_Layer: 0
   m_Name: Gedung Kuliah Ushuludin
   m_TagString: Untagged
@@ -11302,7 +13305,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -11343,12 +13346,26 @@ Transform:
   m_GameObject: {fileID: 1785213267}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.1656975, z: -0, w: 0.9861766}
-  m_LocalPosition: {x: 0.714, y: 0.537, z: -1.2}
-  m_LocalScale: {x: 0.77034, y: 1, z: 0.3049}
+  m_LocalPosition: {x: 0.08662689, y: 0.06515217, z: -0.14559127}
+  m_LocalScale: {x: 0.09346231, y: 0.12132605, z: 0.03699231}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 19.076, z: 0}
+--- !u!114 &1785213272
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1785213267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Perkuliahan
+  deskripsiGedung: 
 --- !u!43 &1791788185
 Mesh:
   m_ObjectHideFlags: 0
@@ -12161,6 +14178,109 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bb977b126bc1b4f15813dcf9da9bb600, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.ProBuilder::UnityEngine.ProBuilder.PolyShape
+--- !u!1 &1959334206
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1959334210}
+  - component: {fileID: 1959334209}
+  - component: {fileID: 1959334208}
+  - component: {fileID: 1959334207}
+  m_Layer: 5
+  m_Name: Canvas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1959334207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1959334206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GraphicRaycaster
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &1959334208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1959334206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 0
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 800, y: 600}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
+--- !u!223 &1959334209
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1959334206}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 0
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
+  m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
+--- !u!224 &1959334210
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1959334206}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1402959483}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
 --- !u!43 &1961570143
 Mesh:
   m_ObjectHideFlags: 0
@@ -12946,6 +15066,7 @@ GameObject:
   - component: {fileID: 2080413354}
   - component: {fileID: 2080413353}
   - component: {fileID: 2080413352}
+  - component: {fileID: 2080413356}
   m_Layer: 0
   m_Name: Dakom
   m_TagString: Untagged
@@ -12999,7 +15120,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -13040,12 +15161,28 @@ Transform:
   m_GameObject: {fileID: 2080413351}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.75591195, z: -0, w: 0.65467334}
-  m_LocalPosition: {x: 1.449, y: 0.537, z: 0.215}
-  m_LocalScale: {x: 0.6002104, y: 1, z: 0.19632813}
+  m_LocalPosition: {x: 0.17580152, y: 0.06515217, z: 0.026085123}
+  m_LocalScale: {x: 0.07282117, y: 0.12132605, z: 0.023819715}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 98.21, z: 0}
+--- !u!114 &2080413356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2080413351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Fak. Dakwah dan Komunikasi
+  deskripsiGedung: ni adalah pusat administrasi dan dekanat Fakultas Dakwah dan Komunikasi.
+    Gedung ini mengatur kegiatan akademik untuk disiplin ilmu yang berkaitan dengan
+    penyiaran, jurnalistik, manajemen dakwah, dan komunikasi penyiaran Islam.
 --- !u!1 &2113651415
 GameObject:
   m_ObjectHideFlags: 0
@@ -13058,6 +15195,7 @@ GameObject:
   - component: {fileID: 2113651418}
   - component: {fileID: 2113651417}
   - component: {fileID: 2113651416}
+  - component: {fileID: 2113651420}
   m_Layer: 0
   m_Name: Asrama Putra
   m_TagString: Untagged
@@ -13111,7 +15249,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -13152,12 +15290,119 @@ Transform:
   m_GameObject: {fileID: 2113651415}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.80464846, z: -0, w: 0.59375155}
-  m_LocalPosition: {x: -0.731, y: 0.537, z: -2.238}
-  m_LocalScale: {x: 0.4705699, y: 1, z: 0.3049}
+  m_LocalPosition: {x: -0.08868921, y: 0.06515217, z: -0.2715277}
+  m_LocalScale: {x: 0.0570924, y: 0.12132605, z: 0.03699231}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: 107.153, z: 0}
+--- !u!114 &2113651420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2113651415}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Asrama Putra
+  deskripsiGedung: Gedung-gedung ini berfungsi sebagai tempat tinggal (asrama atau
+    ma'had) bagi para mahasiswa dan mahasiswi selama menempuh pendidikan. Biasanya,
+    asrama ini diwajibkan bagi mahasiswa baru atau mereka yang mengikuti program
+    pembinaan keagamaan intensif.
+--- !u!1 &2118833302
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2118833303}
+  - component: {fileID: 2118833305}
+  - component: {fileID: 2118833304}
+  m_Layer: 0
+  m_Name: Barcode Project Target Representation
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2118833303
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2118833302}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 980755072}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &2118833304
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2118833302}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 513491657}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &2118833305
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2118833302}
+  m_Mesh: {fileID: 721285455}
 --- !u!1 &2138904286
 GameObject:
   m_ObjectHideFlags: 0
@@ -13170,6 +15415,7 @@ GameObject:
   - component: {fileID: 2138904289}
   - component: {fileID: 2138904288}
   - component: {fileID: 2138904287}
+  - component: {fileID: 2138904291}
   m_Layer: 0
   m_Name: Asrama Putri 2
   m_TagString: Untagged
@@ -13223,7 +15469,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 0f92b5687b527fb4ea3f85d789a29e22, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -13264,17 +15510,35 @@ Transform:
   m_GameObject: {fileID: 2138904286}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0.47707546, z: -0, w: 0.8788623}
-  m_LocalPosition: {x: 0.021, y: 0.537, z: -3.473}
-  m_LocalScale: {x: 0.77034, y: 1, z: 0.44202864}
+  m_LocalPosition: {x: 0.0025479794, y: 0.06515217, z: -0.42136538}
+  m_LocalScale: {x: 0.09346231, y: 0.12132605, z: 0.053629592}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 980755072}
   m_LocalEulerAnglesHint: {x: 0, y: -56.989, z: 0}
+--- !u!114 &2138904291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2138904286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09c33318a56250e44b87499307eba1e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InfoGedung
+  namaGedung: Gedung Asrama Putri 2
+  deskripsiGedung: Gedung-gedung ini berfungsi sebagai tempat tinggal (asrama atau
+    ma'had) bagi para mahasiswa dan mahasiswi selama menempuh pendidikan. Biasanya,
+    asrama ini diwajibkan bagi mahasiswa baru atau mereka yang mengikuti program
+    pembinaan keagamaan intensif.
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 84836509}
-  - {fileID: 159445232}
   - {fileID: 351110837}
   - {fileID: 980755072}
+  - {fileID: 1959334210}
+  - {fileID: 483080411}
+  - {fileID: 739231342}
